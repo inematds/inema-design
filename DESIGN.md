@@ -65,6 +65,12 @@ INEMA ensina IA na prática, de graça, para gente comum: conteúdo aberto (INEM
 
 ### Arte gerada
 - Capa, hero, cena de curso e thumb: Codex image_gen pela assinatura; flux2-klein é reserva. (MEM/feedback_capa_guia_codex; V6-DESIGN.md:93)
+- **Imagem = publicidade de impacto, não retrô (V18, Nei 30/11/2026: "não sei por que você está criando imagens em um tom retrô, e não imagens impactantes como publicidade… vamos mexer nesta regra do kit que está ultrapassada").** Vale para toda cena gerada: hero, banner (a cena), miniatura de curso/trilha, perfis do guia, cena de curso.
+  - Linguagem de campanha publicitária de tecnologia: foto comercial nítida, **um herói grande e claro** por imagem (pessoa com expressão, objeto, aparelho ou tela) em close ou plano médio, num momento de ação; fundo simples que não compete.
+  - Luz de estúdio limpa e forte: luz principal definida + contraluz (rim light) recortando o herói; alto contraste, pretos profundos, brancos limpos, nitidez de produto.
+  - Cor viva e **variada pelo tema** (azul, ciano, verde, magenta, laranja, branco); o amarelo `#FACC15` entra como **acento da marca** (um objeto, um feixe, um detalhe), nunca como banho de luz.
+  - Proibido (o "retrô"): cena inteira lavada de âmbar/laranja/sépia, luz de abajur ou lâmpada incandescente, mesa de madeira à noite, bokeh quente genérico, imagem escura e apagada, granulado ou tom envelhecido, todas as imagens com a mesma cara.
+  - Em grade (vários cartões lado a lado): imagem **sem texto**; o nome fica no HTML. Banner com texto só no topo da página (hero) ou como banner avulso.
 - Texto da arte (gancho, thumb): desenhado DENTRO da imagem pelo Codex, não sobreposto. (MEM/feedback_thumb_viral_codex; LESSONS 08/10)
 - Capa do quadro 0 de reel (r7ex, rtex): cena CHOCANTE do Codex image_gen (o momento da perda/quebra ou o "depois"), manchete desenhada dentro; nunca anúncio calmo nem a solução pronta. Prova `capa/abertura.codex.json` obrigatória: o render recusa sem ela. (D24, 17/11/2026)
 - Conferir o texto que a IA escreveu na imagem antes de publicar ("entomo", "specifiication", "inemafds" já passaram). (SKILL landing :302-303)
@@ -164,9 +170,9 @@ Dono: o gerador do próprio curso (`gerar.py` + `assets/v72.css`). Referência a
 
 ## 6. Linha Banner (portal, eventos, guias)
 Dono: `gerar-banner.sh` + MEM/feedback_banner_estilo_live, feedback_banner_portal_limpo.
-- **live** (padrão): fundo preto com luz âmbar/laranja de palco; letras brancas + dourado/âmbar; ícones em traço dourado.
+- **live** (padrão): letras brancas + uma palavra em dourado; ícones em traço dourado; a **cena** segue a regra de imagem de publicidade (V18, abaixo e em §1 "Arte gerada"), não mais o palco âmbar.
 - **grade**: 6 cartões com objetos 3D dourados; faixa inferior escura com borda dourada. Grade liso só no Atendimento.
-- Dosagem (V8, 10/10/2026): **letras contidas** (branco + UMA palavra grande em dourado) e **cena com luz quente viva** (palco âmbar/laranja, bokeh, reflexos). Nunca tudo dourado, nunca cinza/monocromático.
+- Dosagem (V8, 10/10/2026; cena revista pela V18 em 30/11/2026): **letras contidas** (branco + UMA palavra grande em dourado) e **cena de publicidade de impacto** (V18). Nunca tudo dourado, nunca cinza/monocromático, nunca banho âmbar/laranja na cena inteira.
 - Tipo: sans geométrica (Montserrat/Gotham), extra-bold × fina. **Nunca fonte de jogo** (condensada, inflada, cartunesca). (gerar-banner.sh:55,74) A thumb é a única exceção à condensada (V5).
 - Sem neon azul no título; INEMA.PRO não é referência. Azul (fundo e molduras) só no estilo **opus**, opcional, que só sai quando pedido (tema de IA/chip/modelo). live e grade nunca levam azul. (V6, 10/10/2026)
 - **Selo do nome em azul (V11, 13/10/2026):** quando o banner cita o projeto ou produto, o nome vai em azul `#3B9EFF` (Sora ExtraBold, brilho leve) acima do título, à esquerda (`gerar-banner.sh --selo "Nome"` ou `selo-banner.py`). Se o nome já está no título da imagem, não leva selo. É a única exceção ao "sem azul" do live/grade. Primeiro uso: área inemaSEO (eventos b5d7201, portal 4badec3).
