@@ -21,6 +21,8 @@ Este banco guarda o que o Nei aprovou, reprovou ou escreveu, para a ficha partir
 
 A manchete diz, para qualquer pessoa e em 1 segundo, **o PRODUTO ou o ator (com nome) + o que ele faz com você**, em linguagem de leigo: "ASTRA NÃO TE AVISA", "A IA ENGANA". Nunca metáfora ("rachadura", "no escuro"), conselho vago ("não troque…") ou ordem sem sujeito. Honestidade e ressalva vão no corpo, não amaciando a manchete; a manchete continua verdadeira (sem "quebrou tudo" quando a fonte diz que não). A capa fica na tela pelo menos 4 s.
 
+**A manchete SEMPRE provoca; o vídeo esclarece por dentro (D34, Nei, 01/12/2026: "a manchete sempre pode ser provocativa e dentro se esclarece").** Ao criar manchete, escolha a versão que cutuca (pergunta forte ou tese, ex.: "COLAPSO NOS BANCOS? A IA QUEBROU A CRIPTOGRAFIA"), não a amaciada ("achou uma rachadura"). A ressalva e os números de verdade entram na fala e na tela logo depois (escada §5 do `chamada.md`) e o fecho paga a isca. O que não pode é afirmar como fato consumado, no corpo, o que a fonte nega.
+
 ## Moldes
 
 | Molde | Forma | Quando usar |
@@ -52,6 +54,7 @@ A manchete diz, para qualquer pessoa e em 1 segundo, **o PRODUTO ou o ator (com 
 |---|---|---|
 | 01/12/2026 | "NÃO TROQUE NO ESCURO — SEU AGENTE AVISA?" (Astra, msg 1744) | Conselho com metáfora, sem o nome do produto: "isso não vende para ninguém". E sumiu em 2 s |
 | 01/12/2026 | "PEGUE A NOTA REPETIDA" (notas, msg 1742) | Ordem vaga, sem produto nem efeito para a pessoa |
+| 01/12/2026 | "IA ACHA RACHADURA NA TRANCA ANTI-QUÂNTICA" e "achou uma rachadura" (16:9 lives1, nota 6) | Manchete amaciada; o Nei: provocar na manchete e esclarecer dentro (D34) |
 | 01/12/2026 | "RACHADURA NA COMPUTAÇÃO QUÂNTICA" (rtex pós-quântica) | Metáfora técnica "não diz nada": tem de ser claro para qualquer pessoa o que acontece com os dados dela |
 | 18/11/2026 | "Sua automação falhou de madrugada e ninguém viu?" como única ideia do Zelador | Só a dor; não diz por que a pessoa vai querer o agente |
 | 17/11/2026 | "Você pensou em montar um enxame? A Anthropic mediu…" | Pergunta morna, tom de notícia neutra |
