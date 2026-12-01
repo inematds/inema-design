@@ -23,6 +23,8 @@ A manchete diz, para qualquer pessoa e em 1 segundo, **o PRODUTO ou o ator (com 
 
 **A manchete SEMPRE provoca; o vídeo esclarece por dentro (D34, Nei, 01/12/2026: "a manchete sempre pode ser provocativa e dentro se esclarece").** Ao criar manchete, escolha a versão que cutuca (pergunta forte ou tese, ex.: "COLAPSO NOS BANCOS? A IA QUEBROU A CRIPTOGRAFIA"), não a amaciada ("achou uma rachadura"). A ressalva e os números de verdade entram na fala e na tela logo depois (escada §5 do `chamada.md`) e o fecho paga a isca. O que não pode é afirmar como fato consumado, no corpo, o que a fonte nega.
 
+**Boato (Nei, 01/12/2026: "e quando é boato você cita e afirma que ainda é boato… mas…").** Quando a provocação vem de um boato que circula (ex.: "a IA quebrou a segurança dos bancos"), a fala CITA o boato com todas as letras, diz que ainda é boato, e vira com o "mas…": o que existe de verdade e por que importa ("Ainda é boato. Mas a Anthropic publicou, sim, um ataque…"). O boato pode estar na manchete; a virada vem nos primeiros ~10 s.
+
 ## Moldes
 
 | Molde | Forma | Quando usar |
