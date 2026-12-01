@@ -17,6 +17,10 @@ Este banco guarda o que o Nei aprovou, reprovou ou escreveu, para a ficha partir
 4. **Passe pelos portões de sempre** (`chamada.md`). Verdade continua valendo: a promessa precisa ser o que o produto faz.
 5. **Depois da peça:** frase que o Nei aprovou, reprovou ou escreveu entra aqui, com a data e as palavras dele.
 
+## Regra da manchete (Nei, 01/12/2026)
+
+A manchete diz, para qualquer pessoa e em 1 segundo, **o PRODUTO ou o ator (com nome) + o que ele faz com você**, em linguagem de leigo: "ASTRA NÃO TE AVISA", "A IA ENGANA". Nunca metáfora ("rachadura", "no escuro"), conselho vago ("não troque…") ou ordem sem sujeito. Honestidade e ressalva vão no corpo, não amaciando a manchete; a manchete continua verdadeira (sem "quebrou tudo" quando a fonte diz que não). A capa fica na tela pelo menos 4 s.
+
 ## Moldes
 
 | Molde | Forma | Quando usar |
@@ -34,6 +38,7 @@ Este banco guarda o que o Nei aprovou, reprovou ou escreveu, para a ficha partir
 
 | Data | Peça | Chamada | Molde | Por que funciona |
 |---|---|---|---|---|
+| 01/12/2026 | Astra (vigia-saraev, msg 1744) | "A IA ENGANA" · "ASTRA NÃO TE AVISA" · "O bug do ASTRA resolvido" (palavras do Nei) | Acusação com nome do produto | Produto + o que ele faz com você, entendido em 1 s; vende |
 | 27/11/2026 | Tokens (exemplo do Nei) | "Pare de perder tokens." · "Os engenheiros da Anthropic falando como reduzir a perda de tokens." · "Você nunca mais vai sentir falta dos seus tokens." | Perda virada / Autoridade | Quem já usa sabe da dor; a chamada vende o fim dela |
 | 18/11/2026 | Zelador | "O agente Zelador que te ajuda a melhorar teu sistema todo dia. Quero ele." | Desejo de ter | Nome + ganho diário; vende ter o agente, não o medo da falha |
 | 17/11/2026 | Universidade | "O fim da universidade chegou? Agora o MIT também questiona o modelo de educação…" | Escada | Isca forte sustentada por fato |
@@ -45,6 +50,9 @@ Este banco guarda o que o Nei aprovou, reprovou ou escreveu, para a ficha partir
 
 | Data | Chamada | Motivo |
 |---|---|---|
+| 01/12/2026 | "NÃO TROQUE NO ESCURO — SEU AGENTE AVISA?" (Astra, msg 1744) | Conselho com metáfora, sem o nome do produto: "isso não vende para ninguém". E sumiu em 2 s |
+| 01/12/2026 | "PEGUE A NOTA REPETIDA" (notas, msg 1742) | Ordem vaga, sem produto nem efeito para a pessoa |
+| 01/12/2026 | "RACHADURA NA COMPUTAÇÃO QUÂNTICA" (rtex pós-quântica) | Metáfora técnica "não diz nada": tem de ser claro para qualquer pessoa o que acontece com os dados dela |
 | 18/11/2026 | "Sua automação falhou de madrugada e ninguém viu?" como única ideia do Zelador | Só a dor; não diz por que a pessoa vai querer o agente |
 | 17/11/2026 | "Você pensou em montar um enxame? A Anthropic mediu…" | Pergunta morna, tom de notícia neutra |
 | 17/11/2026 | Abertura com 6 assuntos em 20 s (universidade) | Sumário, não escada |
