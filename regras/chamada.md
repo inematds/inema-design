@@ -85,7 +85,7 @@ assunto do vídeo." (erros de digitação corrigidos)
    universidade, porque faz a pessoa parar para ver, e aí continuamos provocando a escada… se não, nada vai vingar nas
    redes." Provocação forte no título, na capa e na 1ª frase ("O fim da universidade chegou?") é desejada, não defeito.
    O crítico não pune a isca; ele cobra três coisas: (a) a escada logo depois sustenta a provocação com fato verdadeiro,
-   (b) nenhum fato é falso ou exagerado (a isca pode ser pergunta ou tese provocativa, nunca afirmação falsa), (c) o fecho
+   (b) nenhum fato do CORPO é falso ou exagerado (a isca da manchete pode ser pergunta forte, tese provocativa ou o boato que circula, D34; o corpo cita o boato como boato e vira com o "mas…" com o que é real), (c) o fecho
    paga a isca (item 4).
 6. **Pergunta na manchete só com informação logo atrás.** Quadro 0 com a pergunta pode; em até ~3 s entra a manchete
    informativa (quem + o quê, ex.: "MIT E CHINA JÁ MEXERAM NA FACULDADE"), para quem vê sem som.
