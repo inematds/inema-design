@@ -196,6 +196,19 @@ Padrão por canal, quando o pedido não diz: `sim` em lives1, lives4, lives7 e n
 lives2, lives8, lives12 e lives24; lives3 e lives11 decidem pelo assunto (ferramenta que o público já usa = `sim`).
 O crítico (explicavideos `checar_chamada.py` e `critico_chamada.py` 2.37.15 (pergunta 9 `virada`; refazvideo 1.9.1 usa os dois), r7ex 1.12.9 e rtex 1.13.2 barram `publico_ja_sabe: sim` + dor descrita sem `por_que_dor`.
 
+## 2g. Guia de kit que instala produto: o título diz o produto e o que vem pronto (D35, Nei, 02/12/2026)
+
+"Em vez desta mensagem [Fábrica numa caixa: Você desliga o PC. A fábrica segue no ar. Tudo pelo Codex.]… instale o
+INEMACCBOT com outros sistemas completo, ou inemaccbot pronto com sistemas em um Docker, aí explica o que é o Docker."
+
+- Vale para guia, card do portal e tópico de kit que **instala** algo (bot, motor, servidor, Docker, app).
+- **H1** = ação + nome do produto + o que vem dentro ("Instale o inemaccbot com 6 sistemas de vídeo. Tudo pronto num Docker.").
+- **"Em uma frase"** = o que você cria/instala, onde e com o quê ("Você cria um Docker numa VPS com o inemaccbot e os 6 sistemas
+  já instalados… e tudo roda pelo Codex, mesmo com o seu computador desligado"). Não abre por "Você quer que…".
+- Tecnologia que o leigo não conhece (Docker, VPS) ganha **"O que é X"** logo depois: 2–3 frases + comparação do dia a dia.
+- Metáfora ("fábrica numa caixa") e benefício ("desliga o PC") descem para as seções; nunca no lugar do nome.
+- O vídeo segue a D30 (produto primeiro), que já pede o mesmo.
+
 ## 3. Regras que valem em todo motor
 
 1. **Primeiros 15 s (~45 palavras):** a dor ou o desejo, falado em "você". Quem assiste sabe qual é o problema e que é com ele.
