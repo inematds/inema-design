@@ -70,6 +70,7 @@ Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e anális
 - set/26 — Texto da IA na arte com erro ("entomo", "specifiication", "inemafds"): conferir antes de publicar.
 
 ## Página, guia, curso
+- 02/12 — guia inemaccbot/guia/docker: banner da hero centralizado na vertical ao lado de h1 longo caiu no meio, e lead longo (data, travas). Nei: "o banner ficou no meio, tem sempre ficar no topo e espaço para o resumo, senão fica muito poluído". Banner `align-self:start`, lead 2–3 frases.
 - 02/12 — guia inemaccbot/guia/docker: título "Fábrica numa caixa: Você desliga o PC. A fábrica segue no ar. Tudo pelo Codex." e "Em uma frase" pelo desejo ("Você quer que a produção… continue de madrugada"). Nei: "instale o INEMACCBOT com outros sistemas completo… aí explica o que é o Docker"; frase = "criar um docker em uma vps…". Kit que instala: título = produto + o que vem dentro; frase = o que você cria; "O que é Docker" logo abaixo (D35).
 - 19/10 — Capa da formação "Do chat ao agente" com título enorme dourado, escada neon e muitos objetos: "meio poluída… a letra grande amarela fica feio". Capa de curso v7.2 segue a do Terminal: foto calma, título em serifa branca (V15).
 - 18/10 — Curso v7: o visual v7.1 (Sora, `#FACC15`, conteúdo em cartões) foi trocado pelo editorial v7.2 (Fraunces, `#E9B949`, sem cartões), aprovado pelo Nei. Curso novo da linha v7 parte da v7.2, não da v7.1 (V14).
