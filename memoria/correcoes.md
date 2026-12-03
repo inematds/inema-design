@@ -4,6 +4,7 @@ Uma regra por linha, com data. Lido antes de toda peça. Quando o Nei corrigir a
 Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e análises de erro, consolidadas em 10/10/2026.
 
 ## Vídeo — abertura
+- 02/12 — Short lives7 futuro2028 refeito (msg 2009): capa "2027: UMA FÁBRICA, 100 MIL ROBÔS" com portal dourado + 2028 em néon + cidade + drones + multidão na grade + gente de mochila + fileira de robôs. Nei: "capa ficou poluida". Capa = 1 assunto (a fileira de robôs), fundo escuro, sem as referências de estilo do Nei anexadas (elas puxam portal, multidão e néon).
 - 02/12 — mesmo vídeo (Escada 2028): corpo com fotos de gente executiva/escritório (dona de loja no quadro, mulher de blazer, autônomo sorrindo) e muitos recortes do mesmo banner. Nei: "a imagem repetida ou sem clareza fica muito mal, usar pessoas executivo ou assim não é algo que vende, tem sempre mostrar o medo ali, de perder a oportunidade, ou mostrar que você pode aprender fácil". Toda imagem = medo de perder OU aprender fácil; nada de executivo genérico; sem repetir; legível em 1 s.
 - 02/12 — explicavideo Escada 2028 (lives3, msg 2004): capa = banner-infográfico da escada (refeito pelo Codex copiando a referência do Nei: 5 degraus, placas FICARAM PARA TRÁS/PREPARADOS, multidão, 2028+2027) cortado, manchete de 2 linhas por cima e avatar mini. Nei: "estes banners estão muito poluídos, eu dei uma referência mas teria que trabalhar, quem sabe até uma imagem de tela cheia e um pip inicial". Referência = ideia, não molde; capa = 1 imagem forte em tela cheia + Nei em PiP; infográfico só no trecho dele e enxuto (mesma linha da D25, 17/11).
 - 01/12 — pós-quântica (rtex lives1 e 16:9 posquant-l1): manchete amaciada "IA ACHA RACHADURA NA TRANCA ANTI-QUÂNTICA" e fala "achou uma rachadura"; o 16:9 ficou nota 6 de apelo. Nei: "a manchete sempre pode ser provocativa e dentro se esclarece"; "e quando é boato você cita e afirma que ainda é boato… mas…". Regra D34 (`regras/banco-chamadas.md`).
@@ -59,6 +60,7 @@ Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e anális
 - 28/09 — Lote/publicação sem protótipo aprovado.
 
 ## Banner, thumb, arte
+- 02/12 — guia saia-do-chat, `escada.jpg` (9:16 do lote de Shorts reaproveitada no guia): cinco PLACAS grandes de néon com ícone + título + subtítulo por cima de uma escada com gente. Nei: "os al1... al5 ficam poluídos, não combinam com a imagem". Rótulo de degrau = linha fina de néon gravada no próprio degrau (sem placa, caixa, moldura nem ícone), 2–4 palavras; cada degrau com a sua cena; formato do lugar onde entra (guia = 16:9) e uma imagem por idioma. Script: `saia-do-chat/scripts/gera-escada.sh`.
 - 18/10 — Robô de cabeça toda branca, sem área de visão (banners diga-o-que-importa): reprovado. A cabeça precisa de visor/faixa/linha preta na frente.
 - 17/10 — Robô cartoon/fofo (rosto de tela com olhos e sorriso, estilo mascote) na capa do post Execução Longa (INEMA.DEV): reprovado. Robô = estilo Tesla Optimus ou similar, ou realista.
 - 08/10 — Thumb com flux + texto Pillow por cima: reprovada. Codex com o gancho desenhado; estilo variado.
