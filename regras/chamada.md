@@ -246,6 +246,17 @@ Nei, 12/11/2026: "no CTA não deve pedir para a pessoa colocar palavra ou link; 
   falar grátis no inema.club assim pq parece q o chip é gratuito". Em notícia sobre produto (chip, robô, carro, app pago),
   "Grátis no inema ponto club" logo depois do produto soa como se o produto fosse grátis. Escrever o sujeito: "a explicação
   completa está no inema ponto club" / "o kit é grátis no inema ponto club"; sem kit, de preferência sem a palavra "grátis".
+  Quando há entregável nosso (relatório, kit, página), dizer o nome dele: "o relatório está de graça no inema.club" (Nei, 07/12).
+- **A pergunta é direta, de opinião ou de escolha pessoal, fácil de responder em uma linha (Nei, 07/12/2026):** "a pergunta
+  tem ser direta: você compraria um robô para…, e que preço você pagaria pelo robô, e você acha que eles vão dominar o
+  mercado, até que ano acha que ele vai chegar na sua empresa ou sua casa… é assim as perguntas engajando as pessoas".
+  Modelos: "Você compraria X para Y?" · "Quanto você pagaria por X?" · "Você acha que X vai dominar o mercado?" ·
+  "Em que ano você acha que X chega na sua empresa ou na sua casa?". Evitar pergunta vaga ou de especialista
+  ("A IA vai travar por falta de chip?", "Qual tarefa ele faria primeiro?").
+- **Short de notícia vende o que NÓS entregamos (Nei, 07/12/2026):** "o que tem ser 30 segundos é falar do produto… temos o
+  relatório do Elon Musk falando que os robôs vão… inverte o papel, é o que nós vamos entregar". A notícia é o gancho
+  (1ª frase); o corpo diz o que o nosso relatório/kit traz; o fecho diz onde está e faz a pergunta direta. Pode passar de
+  30 s se o conteúdo pedir.
 - Substitui o CTA fixo antigo do r7ex ("Ou me pede o link aqui nos comentários") e o "comenta PALAVRA" do explicavideo e do
   makeshorts. Peças já publicadas não mudam.
 
