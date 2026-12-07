@@ -242,6 +242,10 @@ Nei, 12/11/2026: "no CTA não deve pedir para a pessoa colocar palavra ou link; 
 - **Obrigatório:** uma pergunta de verdade ligada à dor/desejo, que a pessoa responde com a própria opinião ou experiência
   ("E você, já foi enganado por uma IA que disse 'feito'?"), e o lugar: "o kit está grátis no inema.club, direto na internet"
   (ou "tá tudo no inema ponto club" quando não há kit). "Grátis" só se for verdade.
+- **"Grátis" sempre diz O QUE é grátis, e nunca encosta num produto de terceiro (Nei, 07/12/2026, v3 msg 2581):** "não pode
+  falar grátis no inema.club assim pq parece q o chip é gratuito". Em notícia sobre produto (chip, robô, carro, app pago),
+  "Grátis no inema ponto club" logo depois do produto soa como se o produto fosse grátis. Escrever o sujeito: "a explicação
+  completa está no inema ponto club" / "o kit é grátis no inema ponto club"; sem kit, de preferência sem a palavra "grátis".
 - Substitui o CTA fixo antigo do r7ex ("Ou me pede o link aqui nos comentários") e o "comenta PALAVRA" do explicavideo e do
   makeshorts. Peças já publicadas não mudam.
 
