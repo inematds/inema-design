@@ -219,6 +219,9 @@ INEMACCBOT com outros sistemas completo, ou inemaccbot pronto com sistemas em um
 4. **Língua de gente:** rótulo de engenharia ("um dono para cada coisa", `PRONTO:`, preflight) não entra na fala sem a frase
    comum ao lado ("só uma porta grava na agenda"). Lista falada: no máximo 3 itens; o resto "está no kit".
 5. **Aberturas proibidas** (já em `texto.md`): "Imagine…", "Pense num…", "Neste vídeo…", "Hoje vamos falar…", "Você sabia…", "Eu fiz…".
+0. **O que barra e o que é sugestão (D36, Nei, 12/12/2026).** No portão da chamada do explicavideo/refazvideo só barra
+   ENGANO: a chamada afirma o que a fala desmente, promete o que a fala não entrega, ou foge do pedido. As regras desta página
+   continuam valendo para quem ESCREVE; no crítico elas dão nota e sugestão, sem travar o vídeo.
 6. **Teste dos 15 s (crítico/revisor):** "lendo só a chamada ou ouvindo os primeiros 15 s, um desconhecido sabe qual é o problema,
    que é com ele, por que importa, e o nome da solução (se houver)?" Não → nota baixa e `melhorar` com a chamada reescrita.
    Desde a D23, o crítico também reprova a abertura que troca de assunto a cada frase (sumário em vez de escada) e o
@@ -264,7 +267,7 @@ Nei, 12/11/2026: "no CTA não deve pedir para a pessoa colocar palavra ou link; 
 
 | Motor | Onde | Trava |
 |---|---|---|
-| explicavideo | `prompts/bot-ficha.md` (bloco `chamada.json`) | `engine/v2/checar_chamada.py` (forma: fala, tela do fecho, título, yt.txt) antes do avatar (`bot/avatar.sh` e `roda.sh` da sessão) + `engine/v2/critico_chamada.py` (atenção, `claude -p`, nota ≥ 7; até 2 rodadas e depois BARRA, também no `bot/avatar.sh`, desde a 2.27.11; escape `CRITICO_SEGUE=1`; D23 desde a 2.29.11: abertura até o fim da frase, 3 leituras com maioria, persona do `publico` do pedido.json, perguntas `escada` e `paga`, isca não pune; 2.30.11: pergunta `entrega`, o corpo cumpre a isca com algo novo) |
+| explicavideo | `prompts/bot-ficha.md` (bloco `chamada.json`) | `engine/v2/checar_chamada.py` (forma: fala, tela do fecho, título, yt.txt) antes do avatar (`bot/avatar.sh` e `roda.sh` da sessão) + `engine/v2/critico_chamada.py` (desde a 2.42.19 só ENGANO barra, D36; a nota é sugestão; também no `bot/avatar.sh`; escape `CRITICO_SEGUE=1`; D23 desde a 2.29.11: abertura até o fim da frase, 3 leituras com maioria, persona do `publico` do pedido.json, perguntas `escada` e `paga`, isca não pune; 2.30.11: pergunta `entrega`, o corpo cumpre a isca com algo novo) |
 | r7ex | `PADRAO.md` §2.3 e §2.5 (D25), `producao/critico-plano.md`, `prompts/bot-ficha.md`, `modelo/ficha.yaml`, `COMO-PEDIR.md` | `r7ex.py checar` (tipos promessa/acusacao, fala 7 e `cta.a/b/comentario`) + crítico do plano (teste dos 15 s) |
 | rtex | `prompts/bot-ficha.md`, `prompts/critico.md` | `rtex.py checar` (tipos promessa/acusacao; posição e abertura morna, D25) + crítico (teste dos 15 s) |
 | refazvideo | `AGENTS.md` passo 4 (re-tese da abertura, `$OUT/chamada.json`) | `checar_chamada.py --roteiro … --sem-titulo` + `critico_chamada.py` antes do avatar |
