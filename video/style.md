@@ -39,6 +39,7 @@ MS = `~/.claude/skills/makeshorts`, EXV2 = `~/projetos/explicavideos/engine/v2/A
 
 ### Avatar do Nei (todos os formatos — D8, 15/10/2026)
 - **Nunca em tela cheia.** O máximo é meia tela (16:9: metade direita; 9:16: metade de baixo). O `rosto` do explicavideos viral cresce só até meia tela.
+- **Promos 9:16 da imersão (D39, 17/12/2026):** avatar retangular na faixa de baixo (1080x810 em y 1110) o vídeo inteiro, sem bolinha; título em cima, mídia 1080x720 no meio, legenda na emenda.
 - **9:16:** capa sem avatar (texto inicial segurado ~5 s) → avatar em **meio tamanho** no 1º bloco → **PiP** pequeno no canto do 2º bloco em diante, com a cena no quadro inteiro (explicavideos `"avatar_916": "pip"`, `"pip_cena"`, `"capa_segura"`).
 - **Imagens sem repetir:** uma imagem por momento; dado de lugar vira **mapa real** (satélite NASA HLS/GIBS anotado), não foto genérica de novo.
 
