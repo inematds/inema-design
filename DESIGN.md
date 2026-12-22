@@ -120,6 +120,7 @@ Sem raio/sombra e largura máxima definidos para o guia. Ver `DECISOES.md`.
 - Vídeo explicativo obrigatório: seção `#video` logo depois do `#resumo`, com o explicavideo do projeto (explicavideos v2 + avatar do Nei) em embed 16:9, nos 3 idiomas; até sair, marca `<!-- VIDEO: … -->` e a fase 2 do vídeo coloca o embed. O guia sai quando o projeto está pronto e o vídeo entra depois, quando publicado: um não tranca o outro (D21, Nei 13/11/2026). (SK/projetos-landing-guia) **Desde 15/12/2026 (D37) a área tem 5 grupos (explicativo, demo, exemplo, short, relacionado) gerados pelo `~/projetos/guia-videos` entre `<!-- VIDEOS:INICIO/FIM -->`; não escrever vídeo à mão.**
 - `#resumo`: 3–5 frases, 50–100 palavras, logo abaixo da hero. (SKILL :16-22)
 - Sempre PT + `guia/en/` + `guia/es/`.
+- **Mapa "O que gasta IA" (`#custos`, D40, 22/12/2026):** em guia de projeto que usa IA ou API; cartões + tabela por etapa com a variável que escolhe o modelo, nunca o nome do modelo. No celular a tabela vira blocos empilhados. (SK/projetos-landing-guia)
 - **Ordem (V16, 12/11/2026):** entendimento em cima (resumo do assunto, vídeo, fontes, gráficos explicados, plano de ação), depois o divisor `#tecnico` e a zona técnica com fundo `--bg2` (o kit, como funciona, pré-requisitos, guia de uso, números, roadmap). Nav: seções de entendimento + "Kit (técnico)". Nada de comando na parte de cima. (SK/projetos-landing-guia SKILL "Entendimento em cima")
 
 ## 3. Linha Curso v2 ("inema-dark", Tailwind)
