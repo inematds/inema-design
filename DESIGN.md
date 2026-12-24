@@ -122,6 +122,7 @@ Sem raio/sombra e largura máxima definidos para o guia. Ver `DECISOES.md`.
 - Sempre PT + `guia/en/` + `guia/es/`.
 - **Mapa "O que gasta IA" (`#custos`, D40, 22/12/2026):** em guia de projeto que usa IA ou API; cartões + tabela por etapa com a variável que escolhe o modelo, nunca o nome do modelo. No celular a tabela vira blocos empilhados. (SK/projetos-landing-guia)
 - **Lista "O que vem no kit" (`#kit`, D41, 23/12/2026):** em todo guia de projeto com kit, entre `#precisa` e `#comecar`, e nos 3 READMEs; dois blocos (o que o programa faz, o que vem junto), nome + para que serve.
+- **Propósito com nome (D42, 23/12/2026):** rótulo do `#resumo` = "Para que serve este kit" (ou "este guia"); a lista do `#kit` abre com "Este kit serve para…".
 - **Ordem (V16, 12/11/2026):** entendimento em cima (resumo do assunto, vídeo, fontes, gráficos explicados, plano de ação), depois o divisor `#tecnico` e a zona técnica com fundo `--bg2` (o kit, como funciona, pré-requisitos, guia de uso, números, roadmap). Nav: seções de entendimento + "Kit (técnico)". Nada de comando na parte de cima. (SK/projetos-landing-guia SKILL "Entendimento em cima")
 
 ## 3. Linha Curso v2 ("inema-dark", Tailwind)

@@ -62,3 +62,4 @@ Cada decisão do `DECISOES.md` ganha uma linha aqui com o valor antigo. As pági
 | 17/12/2026 | D39 — avatar nos promos da imersão | Meia tela no gancho, depois bolinha de 300 px | Faixa de baixo 1080x810 o vídeo inteiro, sem bolinha | Os 7 promos de janeiro publicados em 16–17/12/2026 |
 | 22/12/2026 | D40 — mapa "O que gasta IA" | Guia sem nada sobre custo de IA nem configuração (D27) | Seção `#custos` com cartões e tabela por etapa, mostrando a variável e não o modelo | Guias publicados até 22/12/2026, menos o do r7ex |
 | 23/12/2026 | D41 — lista "O que vem no kit" | Conteúdo do kit espalhado pelo guia | Seção `#kit` no guia e nos 3 READMEs | Guias publicados até 23/12/2026, menos o plano-b-da-ia |
+| 23/12/2026 | D42 — propósito com nome | Rótulo "Em uma frase" no `#resumo` | "Para que serve este kit" + propósito abrindo o `#kit` | Guias publicados até 23/12/2026, menos o plano-b-da-ia |
