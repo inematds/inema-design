@@ -63,3 +63,4 @@ Cada decisão do `DECISOES.md` ganha uma linha aqui com o valor antigo. As pági
 | 22/12/2026 | D40 — mapa "O que gasta IA" | Guia sem nada sobre custo de IA nem configuração (D27) | Seção `#custos` com cartões e tabela por etapa, mostrando a variável e não o modelo | Guias publicados até 22/12/2026, menos o do r7ex |
 | 23/12/2026 | D41 — lista "O que vem no kit" | Conteúdo do kit espalhado pelo guia | Seção `#kit` no guia e nos 3 READMEs | Guias publicados até 23/12/2026, menos o plano-b-da-ia |
 | 23/12/2026 | D42 — propósito com nome | Rótulo "Em uma frase" no `#resumo` | "Para que serve este kit" + propósito abrindo o `#kit` | Guias publicados até 23/12/2026, menos o plano-b-da-ia |
+| 24/12/2026 | D43 — "Quanto custa" | Rótulo "O que gasta IA"; projeto sem IA sem seção | Seção "Quanto custa" abrindo com a resposta de preço, no guia e nos READMEs | Guias publicados até 24/12/2026; os de novembro e dezembro são atualizados pelo lote-custo-nov-dez |
