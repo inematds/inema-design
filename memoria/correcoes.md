@@ -71,6 +71,8 @@ Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e anális
 - set/26 — Texto da IA na arte com erro ("entomo", "specifiication", "inemafds"): conferir antes de publicar.
 
 ## Página, guia, curso
+- 25/12 — guia continuidade-ciber: área de vídeos fora da coluna, colada na borda esquerda da tela. Nei: "neste o layout está errado". Todo bloco da página fica dentro de `.wrap`, inclusive o que o robô `guia-videos` insere; conferir com print de 1440 px, não só a rolagem horizontal (ela passava).
+- 25/12 — guia vigia-de-loja: 5 fotos com rosto inventado, sérias ou cansadas ("expressão cansada" estava no pedido). Nei: "não gostei das imagens das pessoas". Mesma falha de 16/12: o script citava a grade `figuras-humanas` só no texto, sem anexar a foto (`-i`). Sem foto anexada, não gerar rosto; em `#quem`, sorriso natural.
 - 16/12 — guia fim-emprego: 5 fotos com rosto (3 de `#quem`, 2 das questões) no tom V18: contorno azul/ciano no rosto, holograma, cara fechada. Nei: "os modelos que você está usando no guia, deve atualizar eles, já mandei uma lista de pessoas". Foto com rosto no guia = V20 (`~/projetos/wifi/figuras-humanas/`); V18 só para cena sem rosto.
 - 09/12 — Carrossel Z: a segunda imagem do topo mostrava cartões abstratos e o Nei perguntou o que ela queria dizer. Troca por três slides do próprio kit (pergunta, pista e resposta), com legenda que leva ao exemplo completo. Quando a imagem serve para demonstrar uma saída, mostre a saída do projeto.
 - 02/12 — guia inemaccbot/guia/docker: banner da hero centralizado na vertical ao lado de h1 longo caiu no meio, e lead longo (data, travas). Nei: "o banner ficou no meio, tem sempre ficar no topo e espaço para o resumo, senão fica muito poluído". Banner `align-self:start`, lead 2–3 frases.
