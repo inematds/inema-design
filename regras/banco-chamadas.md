@@ -42,6 +42,7 @@ A manchete diz, para qualquer pessoa e em 1 segundo, **o PRODUTO ou o ator (com 
 
 | Data | Peça | Chamada | Molde | Por que funciona |
 |---|---|---|---|---|
+| 28/12/2026 | Relatório de IA sem conferir (vigia-beprecht) | "Quantas pessoas serão demitidas porque entregam relatório para a diretoria sem conferir?" · "Você demitiria alguém que te entregou um relatório feito pela IA e não revisou?" · "Esta loucura vai pegar todo mundo, olha só…" (palavras do Nei) | Pergunta que põe a pessoa no lugar de julgar | O leigo se vê na cena: medo de perder o emprego ou decisão de chefe |
 | 01/12/2026 | Astra (vigia-saraev, msg 1744) | "A IA ENGANA" · "ASTRA NÃO TE AVISA" · "O bug do ASTRA resolvido" (palavras do Nei) | Acusação com nome do produto | Produto + o que ele faz com você, entendido em 1 s; vende |
 | 27/11/2026 | Tokens (exemplo do Nei) | "Pare de perder tokens." · "Os engenheiros da Anthropic falando como reduzir a perda de tokens." · "Você nunca mais vai sentir falta dos seus tokens." | Perda virada / Autoridade | Quem já usa sabe da dor; a chamada vende o fim dela |
 | 18/11/2026 | Zelador | "O agente Zelador que te ajuda a melhorar teu sistema todo dia. Quero ele." | Desejo de ter | Nome + ganho diário; vende ter o agente, não o medo da falha |
@@ -54,6 +55,7 @@ A manchete diz, para qualquer pessoa e em 1 segundo, **o PRODUTO ou o ator (com 
 
 | Data | Chamada | Motivo |
 |---|---|---|
+| 28/12/2026 | "A IA TE PASSOU NÚMEROS ERRADOS?" (vigia-beprecht) | Pergunta que se responde com "não": "não tem gatilho mental de atenção" |
 | 01/12/2026 | "NÃO TROQUE NO ESCURO — SEU AGENTE AVISA?" (Astra, msg 1744) | Conselho com metáfora, sem o nome do produto: "isso não vende para ninguém". E sumiu em 2 s |
 | 01/12/2026 | "PEGUE A NOTA REPETIDA" (notas, msg 1742) | Ordem vaga, sem produto nem efeito para a pessoa |
 | 01/12/2026 | "IA ACHA RACHADURA NA TRANCA ANTI-QUÂNTICA" e "achou uma rachadura" (16:9 lives1, nota 6) | Manchete amaciada; o Nei: provocar na manchete e esclarecer dentro (D34) |

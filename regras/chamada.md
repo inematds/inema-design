@@ -209,6 +209,24 @@ INEMACCBOT com outros sistemas completo, ou inemaccbot pronto com sistemas em um
 - Metáfora ("fábrica numa caixa") e benefício ("desliga o PC") descem para as seções; nunca no lugar do nome.
 - O vídeo segue a D30 (produto primeiro), que já pede o mesmo.
 
+## 2h. Refaz de reel: o apelo emocional do original não se perde (D49, Nei, 28/12/2026)
+
+Caso: vigia-beprecht, "A IA te passou números errados?" (lives2, 27/12). O original abria com o rosto na câmera e "surto
+coletivo no Vale do Silício". O nosso tirou a vivência do autor (certo) e pôs pesquisa no lugar: 270 líderes, cinco percentuais,
+um caso. Nei: "o vídeo original tem um apelo que você não coloca no vídeo… todo apelo emocional personalizado" e "até o título,
+veja que não tem gatilho mental de atenção". Vale a §2b inteira, que até aqui só era cobrada no r7ex e no rtex, mais isto:
+
+1. **Onde sai a vivência do autor entra a posição do Nei**, com as palavras dele. Sem posição dele sobre o assunto, acuse ou
+   provoque direto em "você"; nunca invente opinião nem vivência.
+2. **Conta uma história, não uma pesquisa.** Uma cena que a pessoa já viveu, com fala e consequência ("o diretor pergunta: de
+   onde veio esse número? E você não sabe"). Um número forte sustenta; cinco esfriam.
+3. **Manchete que acusa ou choca**, em 3 a 6 palavras. Pergunta que se responde com "não" e segue rolando é reprovada.
+4. **Entrada com pancada:** a manchete ou um carimbo bate sobre uma cena concreta (ideia do Nei: um documento e o carimbo
+   vermelho REPROVADO caindo em cima). O quadro 0 já nasce completo; o golpe vem perto de 1 s, sem som de
+   efeito (D7). No explicavideos: `selo` + `"selo_grande": true` + `selo_at: 0.9` no item da capa.
+5. **O Nei aparece desde o quadro 0**, em meia tela (D8), e volta grande na virada e no fecho. No explicavideos:
+   `"capa_com_avatar": true`.
+
 ## 3. Regras que valem em todo motor
 
 1. **Primeiros 15 s (~45 palavras):** a dor ou o desejo, falado em "você". Quem assiste sabe qual é o problema e que é com ele.
