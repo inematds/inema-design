@@ -220,7 +220,7 @@ veja que não tem gatilho mental de atenção". Vale a §2b inteira, que até aq
    provoque direto em "você"; nunca invente opinião nem vivência.
 2. **Conta uma história, não uma pesquisa.** Uma cena que a pessoa já viveu, com fala e consequência ("o diretor pergunta: de
    onde veio esse número? E você não sabe"). Um número forte sustenta; cinco esfriam.
-3. **Manchete que acusa ou choca**, em 3 a 6 palavras. Pergunta que se responde com "não" e segue rolando é reprovada.
+3. **Manchete que diz quem fez e acusa ou choca**, em 3 a 7 palavras ("A IA INVENTOU O NÚMERO. VOCÊ ASSINOU."). Pergunta que se responde com "não" e segue rolando é reprovada.
 4. **Entrada com pancada:** a manchete ou um carimbo bate sobre uma cena concreta (ideia do Nei: um documento e o carimbo
    vermelho REPROVADO caindo em cima). O quadro 0 já nasce completo; o golpe vem perto de 1 s, sem som de
    efeito (D7). No explicavideos: `selo` + `"selo_grande": true` + `selo_at: 0.9` no item da capa.
