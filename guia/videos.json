@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "gRSzvPKAXYg",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Cada página da IA sai com uma cara diferente? Conheça o INEMA Design #shorts",
+   "data": "2026-12-28",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
    "id": "dkOgmiv4wDI",
    "tipo": "explicativo",
    "formato": "16:9",
@@ -9,7 +19,7 @@
    "titulo": "INEMA Design: pare de repetir para a IA a mesma correção de visual",
    "data": "2026-12-26",
    "canal": "",
-   "fonte": "auto"
+   "fonte": "manual"
   }
  ]
 }
