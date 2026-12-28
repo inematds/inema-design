@@ -204,7 +204,7 @@ Dono: `~/projetos/output/thumbviral/` + MEM/feedback_thumb_viral_codex.
 
 ## 8. Linha Vídeo
 Regras completas em `video/style.md` (padrão INEMA preenchido) e `video/camera.md`.
-- Legenda de reel: Montserrat Black, contorno preto 8px, palavra-chave amarelo `#FACC15` (V7, 10/10/2026; antes âmbar `#F5A623`), ≥ 64px (86px no empilhado). (MS spec-reel.md:60-64)
+- Legenda de reel: Montserrat Black, contorno preto 8px, palavra-chave amarelo `#FACC15` (V7, 10/10/2026; antes âmbar `#F5A623`), ≥ 64px (86px no empilhado). (MS spec-reel.md:60-64) **Perfil viral do explicavideos (D50, 28/12/2026): branca com contorno preto 8px e palavra falada em azul `#38BDF8` ou verde `#4ADE80`, uma cor por frase, sem amarelo.**
 - Paletas dos motores próprios (hoje no código, sem arquivo):
   - eventosextremospub `motor/mapa.html`: fundo `#05080c`, vermelho `#ff2a1f`, âmbar `#ffd23f`, azul `#5ec8ff`, Inter.
   - finviral `motor/palco.html`: `--ink #0b0f14`, `--red #ff2a1f`, `--amb #ffd23f`, `--grn #2bff88`, `--blu #5ec8ff`; Archivo Black + Inter.

@@ -66,7 +66,7 @@ MS = `~/.claude/skills/makeshorts`, EXV2 = `~/projetos/explicavideos/engine/v2/A
 - **r7ex (D18, 28/10/2026):** fala a 160–190 palavras/min (roteiro 450–620 caracteres; a montagem estica até ~182, máx. 12%), ~0,75 s de silêncio (voz + trilha) antes da máxima, e o cartão do comentário segurado 9 s depois da última palavra com o gesto de comentar encenado, avatar congelado, trilha continuando, sem legenda.
 
 ### Texto na tela
-- Legenda palavra a palavra, 1–3 palavras, ≤ 22 caracteres; Montserrat Black, contorno preto 8px, palavra-chave amarelo `#FACC15` (V7, 10/10/2026; antes âmbar `#F5A623`), ≥ 64px. (spec-reel.md:60-64)
+- Legenda palavra a palavra, 1–3 palavras, ≤ 22 caracteres; Montserrat Black, contorno preto 8px, palavra-chave amarelo `#FACC15` (V7, 10/10/2026; antes âmbar `#F5A623`), ≥ 64px. (spec-reel.md:60-64) **Perfil viral do explicavideos (D50, 28/12/2026): branca com contorno preto 8px e palavra falada em azul `#38BDF8` ou verde `#4ADE80`, uma cor por frase, sem amarelo.**
 - Safe area: topo 10%, base 20%, laterais 6%, coluna direita 12%. Legenda não cobre o rosto. (reel-profiles.json)
 
 ### Áudio
