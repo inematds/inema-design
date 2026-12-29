@@ -1,5 +1,9 @@
 # Chamada: clareza + atenção (vídeo, reel, guia, portal, Telegram)
 
+> **Antes de tudo, leia `voz-nei.md` (D53, Nei, 29/12/2026): é o modelo de como o Nei fala.** Escreva a fala por ele primeiro e só
+> depois preencha o bloco CHAMADA. Em conflito de jeito de falar, `voz-nei.md` vence. Em notícia e opinião, `metodo` é `null` e o kit
+> não entra na fala.
+
 Decisão do Nei, 12/11/2026 (D20): "não adianta ele estar claro e correto se não chama atenção, não mexe na dor ou desejo".
 Caso que gerou a regra: vídeo "escrita-e-engenharia" (lives3, 12/11). Mostrou o inventário do kit ("8 frases", "um dono para
 cada coisa", "número sensível com nome") e a pessoa só entendia a importância no fim. O nome do método ("prompt com prova")

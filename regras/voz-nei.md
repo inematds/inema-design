@@ -1,0 +1,115 @@
+# A voz do Nei: modelo para reel, short e vídeo falado (D53, Nei, 29/12/2026)
+
+**Leia antes de qualquer regra de chamada, estrutura ou crítica. Em conflito de jeito de falar, este arquivo vence.**
+
+Nei: "quero criar um modelo para você entender o estilo de falar, de gerar vídeo, porque você leva para modelos críticos que
+não agregam em nada; esforço que fizemos e ninguém vai assistir, porque não é assim que os humanos e as redes sociais
+trabalham."
+
+## Em uma frase
+
+O Nei conta uma novidade para um amigo, diz de que lado está, explica com algo que todo mundo já viveu, manda fazer uma coisa e
+cutuca. Não apresenta relatório, não divulga kit e não se defende de quem vai discordar.
+
+## O caminho da fala
+
+| | O que faz | Do jeito dele |
+|---|---|---|
+| 1. Novidade | Conta como quem chega com a notícia | "Bill Gates agora saiu com mais uma…" |
+| 2. Choque | O que foi dito, direto, número redondo | "Dois, três anos de sofrimento. Depois vinte de mudança, até tudo virar normal." |
+| 3. Lado | Concorda, discorda ou desconfia, na hora | "E olha, dessa vez eu acho que ele tem razão." |
+| 4. Por quê | Uma lembrança que a pessoa também tem | "Toda mudança levava dez anos. Foi assim com o celular, com a internet." |
+| 5. Faça | Uma ordem só, e como fazer em palavras simples | "Sai do chat." E aí a escada, do um ao cinco. |
+| 6. Prova | O que ele mesmo já faz, só quando ele contou | "Cinquenta, sessenta por cento do que eu faço já roda sozinho." |
+| 7. Cutucada | Pergunta curta que mexe com a pessoa | "E aí, quando tu vai começar?" |
+
+É um caminho, não um formulário. Fala curta pode pular o 4 ou o 6. **1, 2, 3 e 7 não se pulam.** O 3 e o 6 vêm do Nei: sem
+posição dele no pedido, pergunte ou cutuque em "você"; nunca invente opinião nem experiência.
+
+## Aberturas reais dele
+
+- "Bill Gates agora saiu com mais uma…" (29/12/2026)
+- "Olha só o que o Bill Gates tá falando. E olha, dessa vez eu acho que ele tem razão." (29/12/2026)
+- "A Anthropic lançou o recurso de criar um app no teu desktop. Isso parece ser incrível, todo mundo tá falando disso. Porém tem
+  um problema: é uma armadilha." (29/11/2026)
+- "Faz um ano que eu falo disso: a ideia é boa, mas o custo é proibitivo." (17/11/2026)
+- "O fim da universidade chegou? Agora o MIT também questiona o modelo de educação." (17/11/2026)
+
+## Como ele fala
+
+- **Pergunta e responde ele mesmo:** "Então, o que que acontece?", "E o que eu sugiro?". É a marca mais forte das lives.
+- **Liga as frases com "e", "então", "aí", "porque", "porém".** Frase solta de cartaz não é ele.
+- **"Tu" e "você" misturados**, "tá", "pra", "a gente". Um "né" ou "olha" de vez em quando, não em toda frase.
+- **Fecha a ideia com uma tirada:** "isso é uma loucura", "entendeu a jogada dos caras?", "não seja dependente".
+- **Número do jeito que se conta:** "dois, três anos", "cinquenta, sessenta por cento".
+- **Exemplo de gente:** celular, internet, computador, emprego, conta para pagar.
+
+Na fala final, tire só o que é tropeço do improviso: repetição, frase pela metade, a mesma ideia duas vezes. O resto fica.
+
+## O que mata a fala
+
+| Não | Por quê |
+|---|---|
+| "Foi no Decoder, do The Verge, conversando com…" | Ninguém no feed quer a ficha da fonte. Vai no crédito da tela e na descrição |
+| "São estimativas, não datas" · "é a minha leitura, não a dele" | É defesa contra quem corrige; quem está rolando a tela sai |
+| "Raio-x", "conferidor", "kit X", "método Y" antes da pessoa se importar | Vira propaganda de uma coisa que ela não conhece |
+| "Neste vídeo", "eu vou te mostrar", lista do que vem | Promete em vez de contar |
+| Dois ou três assuntos em 50 segundos | Vira sumário |
+
+Em notícia e opinião o kit não aparece na fala. No fim basta "tá tudo grátis no inema.club". Vídeo de ferramenta segue a §2e da
+`chamada.md`, com esta voz.
+
+## O mesmo assunto, dos dois jeitos
+
+**Reprovado** (short publicado em 29/12/2026):
+> Bill Gates deu dois prazos para a inteligência artificial mudar o seu trabalho. Dois a três anos e vinte anos. É sério. Foi no
+> Decoder, do The Verge, conversando com Nilay Patel. São estimativas, não datas. E eu vou te mostrar o raio-x que descobre quais
+> das suas tarefas mudam primeiro.
+
+**No modelo** (montado com as falas dele):
+> Bill Gates agora saiu com mais uma. Diz que vêm aí dois, três anos de sofrimento. E depois, uns vinte anos de mudança, até tudo
+> virar normal. E olha, dessa vez eu acho que ele tem razão.
+>
+> Sabe por quê? Porque toda mudança sempre levou dez anos. Cinco pros que queriam mudar, e mais cinco pros que não queriam e
+> acabaram mudando igual. Foi assim com o computador, com a internet, com o celular. Agora, com a inteligência artificial, isso é
+> uma loucura. As pessoas não tão preparadas.
+>
+> E o que eu sugiro? Sai do chat. Pensa numa escada. No um, tu faz tudo na mão. No dois, tu usa o chat. No três, tu constrói uma
+> solução que anda sozinha. No quatro, ela roda e tu só revisa. No cinco, ela roda cem por cento sozinha.
+>
+> Eu já tenho cinquenta, sessenta por cento do que eu faço no cinco. E aí, quando tu vai começar? Tá tudo grátis no inema.club.
+
+## Como escrever e como revisar
+
+1. **Se o Nei mandou a fala, a fala é dele.** Arrume o tropeço e o começo; não reescreva no formato de um motor.
+2. **Sem fala dele:** conte o assunto em voz alta para um amigo que não mexe com IA, em um minuto. Isso é o roteiro. Só depois
+   preencha os campos que o motor pede.
+3. **Uma revisão só, com três perguntas:** um amigo pararia para ouvir a primeira frase? Dá para saber de que lado o Nei está? Dá
+   para repetir a história para outra pessoa? Três "sim", está pronto.
+4. **A crítica corta ou corrige, não acrescenta.** Ela não põe ressalva, fonte falada, nome de método nem frase a mais. Só barra
+   mentira e coisa que não se entende.
+5. **Não inventar continua valendo:** nem número, nem fala, nem experiência do Nei. Simplificar pode.
+
+## O que os números dizem (29/12/2026)
+
+- Leitura do YouTube perto de 24 h após publicar (x3, tabela `vigia_leituras`). Clima (lives10), que só diz o fato e o risco: mediana de 1.236 views em
+  195 vídeos. INEMA TDS (lives1): 26 em 171.
+- Nos canais de IA, título com kit, guia, método ou grátis: mediana 5 (114 vídeos). Os outros: 13 (741). Com Musk, Google, Tesla,
+  China e afins: 33 (49). Com robô: 28,5 (68).
+- A nota dos críticos não acompanhou as views (correlação entre −0,18 e +0,11; `wifi/ESTUDO-CRITICOS-2026-12-22.md`).
+- **Cuidado:** isso mostra o que andou junto, não a causa. Canal, assunto e público também mudam. O modelo ainda não foi provado
+  com views.
+
+## Banco de falas (cresce sempre)
+
+Fala ditada ou corrigida pelo Nei entra aqui na hora, com data, como ele disse. Valem mais que qualquer regra acima.
+
+- 29/12/2026, Bill Gates: "Olha só o que o Bill Gates tá falando. E olha, dessa vez eu acho que ele tem razão. (…) Eu sempre dizia
+  que qualquer mudança era dez anos, porque cinco anos os que queriam mudar e mais cinco dos que não queriam e depois acabavam
+  mudando. Assim foi celular, foi internet, foi computador e tudo mais. E agora com a inteligência artificial isso é uma loucura. E
+  o que eu sugiro para todo mundo? Você tem que sair do chat. (…) Vocês sabiam que eu já tenho em torno de 50, 60% de tudo que eu
+  tenho que fazer, ele é sozinho? Já tá no L5. E aí, pergunto pra vocês, quando tu vai começar?"
+- 29/12/2026, como ele começaria o mesmo vídeo: "Bill Gates agora saiu com mais uma…"
+- 29/11/2026, apps do Claude: "isso parece ser incrível, todo mundo tá falando disso, porém tem um problema, é uma armadilha (…)
+  muito melhor seria se você constrói a solução e depois cria um lugar para compartilhar esse app, ou até rodar no teu próprio
+  computador. Você entendeu a jogada dos caras? Não seja dependente."

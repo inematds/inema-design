@@ -71,3 +71,4 @@ Cada decisão do `DECISOES.md` ganha uma linha aqui com o valor antigo. As pági
 | 28/12/2026 | D50 — legenda do perfil viral do explicavideos | Palavra falada em âmbar `#ffb638`, sombra sem contorno | Contorno preto 8px, palavra falada em azul ou verde | Vídeos publicados até 28/12/2026; r7ex, rtex e makeshorts |
 | 29/12/2026 | D51 — refaz fiel de reel | Fato sem fonte pública saía e entrava pesquisa ou outro assunto | Mesmo fato central, contado como "eu soube"; relato dito como relato | Vídeos do vigia-beprecht de 27/12/2026 |
 | 29/12/2026 | D52 — ressalva na fala de reel e short | Fonte, entrevistador e "são estimativas" ditos na fala depois do gancho | Só no crédito da tela e na descrição; a fala vai do gancho ao choque | Short "Bill Gates: 2 anos e 20 anos" (lives1, 29/12/2026) |
+| 29/12/2026 | D53 — modelo da voz do Nei | Fala escrita a partir do bloco CHAMADA e dos críticos | Fala escrita primeiro por `regras/voz-nei.md` | Roteiros até 29/12/2026 |
