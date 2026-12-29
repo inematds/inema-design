@@ -32,7 +32,17 @@ posição dele no pedido, pergunte ou cutuque em "você"; nunca invente opinião
 - **A última coisa falada é a cutucada.** O inema.club, quando entra, vem logo antes dela.
 - **Manchete do quadro 0:** é o choque (2), com quem ou o quê, em poucas palavras. Ex.: "VÊM AÍ 2 A 3 ANOS DE SOFRIMENTO", sobre a foto do Gates.
 
+## Dois jeitos de abrir
+
+- **Contar a novidade:** "Bill Gates agora saiu com mais uma…"
+- **Fazer sentir primeiro:** põe a pessoa numa cena de medo que o corpo entende (um assalto) e só depois liga ao assunto. "Você já se
+  imaginou…?" vale quando a cena dá um aperto; continua morna quando é sobre ferramenta ("Você já imaginou montar um agente?").
+  A imagem da abertura volta no fecho.
+
 ## Aberturas reais dele
+
+- "Você já se imaginou sendo assaltado? Pois imagine o trauma e o sofrimento. É isso que muitos falam, e agora até o Bill Gates,
+  falando dos 2 a 3 anos de sofrimento e 20 de transformação. Vou explicar o que eu vejo nisso." (29/12/2026)
 
 - "Bill Gates agora saiu com mais uma…" (29/12/2026)
 - "Olha só o que o Bill Gates tá falando. E olha, dessa vez eu acho que ele tem razão." (29/12/2026)
@@ -59,7 +69,7 @@ Na fala final, tire só o que é tropeço do improviso: repetição, frase pela 
 | "Foi no Decoder, do The Verge, conversando com…" | Ninguém no feed quer a ficha da fonte. Vai no crédito da tela e na descrição |
 | "São estimativas, não datas" · "é a minha leitura, não a dele" | É defesa contra quem corrige; quem está rolando a tela sai |
 | "Raio-x", "conferidor", "kit X", "método Y" antes da pessoa se importar | Vira propaganda de uma coisa que ela não conhece |
-| "Neste vídeo", "eu vou te mostrar", lista do que vem | Promete em vez de contar |
+| "Neste vídeo", "eu vou te mostrar o raio-x que…", lista do que vem | Promete em vez de contar. "Vou te explicar como eu vejo isso" pode: é ele tomando posição, depois do choque |
 | Dois ou três assuntos em 50 segundos | Vira sumário |
 
 Em notícia e opinião o kit não aparece na fala. Perto do fim basta dizer o que está lá: "a escada tá grátis no inema.club". Vídeo de ferramenta segue a §2e da
@@ -127,6 +137,9 @@ Fala ditada ou corrigida pelo Nei entra aqui na hora, com data, como ele disse. 
   mudando. Assim foi celular, foi internet, foi computador e tudo mais. E agora com a inteligência artificial isso é uma loucura. E
   o que eu sugiro para todo mundo? Você tem que sair do chat. (…) Vocês sabiam que eu já tenho em torno de 50, 60% de tudo que eu
   tenho que fazer, ele é sozinho? Já tá no L5. E aí, pergunto pra vocês, quando tu vai começar?"
+- 29/12/2026, outra abertura para o mesmo assunto: "você já se imaginou sendo assaltado? pois imagine o trauma e sofrimento, é isso que
+  muitos falam e agora até o Bill Gates falando dos 2 a 3 anos de sofrimento e 20 de transformação, vou explicar sobre o que eu vejo
+  isso."
 - 29/12/2026, como ele começaria o mesmo vídeo: "Bill Gates agora saiu com mais uma…"
 - 29/11/2026, apps do Claude: "isso parece ser incrível, todo mundo tá falando disso, porém tem um problema, é uma armadilha (…)
   muito melhor seria se você constrói a solução e depois cria um lugar para compartilhar esse app, ou até rodar no teu próprio
