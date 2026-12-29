@@ -26,6 +26,12 @@ cutuca. Não apresenta relatório, não divulga kit e não se defende de quem va
 É um caminho, não um formulário. Fala curta pode pular o 4 ou o 6. **1, 2, 3 e 7 não se pulam.** O 3 e o 6 vêm do Nei: sem
 posição dele no pedido, pergunte ou cutuque em "você"; nunca invente opinião nem experiência.
 
+- **Assunto sem famoso nem notícia:** a novidade é a cena ("Tem gente entregando relatório feito pela IA sem revisar") e o choque é
+  onde ela dá errado ("Aí o chefe pergunta de onde veio o número, e a pessoa não sabe").
+- **O 4 pode ser comparação do dia a dia criada por quem escreve** (a conta do restaurante). História vivida pelo Nei, não.
+- **A última coisa falada é a cutucada.** O inema.club, quando entra, vem logo antes dela.
+- **Manchete do quadro 0:** é o choque (2), com quem ou o quê, em poucas palavras. Ex.: "VÊM AÍ 2 A 3 ANOS DE SOFRIMENTO", sobre a foto do Gates.
+
 ## Aberturas reais dele
 
 - "Bill Gates agora saiu com mais uma…" (29/12/2026)
@@ -39,7 +45,7 @@ posição dele no pedido, pergunte ou cutuque em "você"; nunca invente opinião
 
 - **Pergunta e responde ele mesmo:** "Então, o que que acontece?", "E o que eu sugiro?". É a marca mais forte das lives.
 - **Liga as frases com "e", "então", "aí", "porque", "porém".** Frase solta de cartaz não é ele.
-- **"Tu" e "você" misturados**, "tá", "pra", "a gente". Um "né" ou "olha" de vez em quando, não em toda frase.
+- **"Tu" e "você" misturados**, "tá", "pra", "a gente". "Tu" cai bem quando manda fazer e na cutucada. Um "né" ou "olha" de vez em quando, não em toda frase.
 - **Fecha a ideia com uma tirada:** "isso é uma loucura", "entendeu a jogada dos caras?", "não seja dependente".
 - **Número do jeito que se conta:** "dois, três anos", "cinquenta, sessenta por cento".
 - **Exemplo de gente:** celular, internet, computador, emprego, conta para pagar.
@@ -56,7 +62,7 @@ Na fala final, tire só o que é tropeço do improviso: repetição, frase pela 
 | "Neste vídeo", "eu vou te mostrar", lista do que vem | Promete em vez de contar |
 | Dois ou três assuntos em 50 segundos | Vira sumário |
 
-Em notícia e opinião o kit não aparece na fala. No fim basta "tá tudo grátis no inema.club". Vídeo de ferramenta segue a §2e da
+Em notícia e opinião o kit não aparece na fala. Perto do fim basta dizer o que está lá: "a escada tá grátis no inema.club". Vídeo de ferramenta segue a §2e da
 `chamada.md`, com esta voz.
 
 ## O mesmo assunto, dos dois jeitos
@@ -77,7 +83,19 @@ Em notícia e opinião o kit não aparece na fala. No fim basta "tá tudo gráti
 > E o que eu sugiro? Sai do chat. Pensa numa escada. No um, tu faz tudo na mão. No dois, tu usa o chat. No três, tu constrói uma
 > solução que anda sozinha. No quatro, ela roda e tu só revisa. No cinco, ela roda cem por cento sozinha.
 >
-> Eu já tenho cinquenta, sessenta por cento do que eu faço no cinco. E aí, quando tu vai começar? Tá tudo grátis no inema.club.
+> Eu já tenho cinquenta, sessenta por cento do que eu faço no cinco. A escada tá grátis no inema.club. E aí, quando tu vai
+> começar?
+
+**Outro assunto, escrito só com este modelo** (teste de 29/12/2026; o Nei ainda não aprovou):
+> Olha só o que tá acontecendo: tem gente entregando relatório feito pela IA sem revisar. Aí o número tá errado, o chefe pergunta de
+> onde veio, e a pessoa não sabe. E olha, usar IA tá certo. O erro é assinar sem conferir.
+>
+> Sabe por quê? Porque é igual conta de restaurante. Não foi tu que somou, mas quem paga é tu. Então tu dá uma olhada antes, né? Com o
+> relatório é a mesma coisa: a IA escreve, mas o nome que tá ali é o teu.
+>
+> E o que eu sugiro? Confere antes de assinar. Pega cada número e pergunta: de onde saiu isso? Não achou? Então tira.
+>
+> E aí, o último relatório que tu entregou, tu sabe explicar?
 
 ## Como escrever e como revisar
 
