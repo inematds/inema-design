@@ -216,8 +216,12 @@ coletivo no Vale do Silício". O nosso tirou a vivência do autor (certo) e pôs
 um caso. Nei: "o vídeo original tem um apelo que você não coloca no vídeo… todo apelo emocional personalizado" e "até o título,
 veja que não tem gatilho mental de atenção". Vale a §2b inteira, que até aqui só era cobrada no r7ex e no rtex, mais isto:
 
-1. **Onde sai a vivência do autor entra a posição do Nei**, com as palavras dele. Sem posição dele sobre o assunto, acuse ou
-   provoque direto em "você"; nunca invente opinião nem vivência.
+0. **O fato central do original é o do nosso (D51, Nei, 29/12/2026).** Mesmo fato na manchete e na 1ª frase, mesma ordem, palavras
+   novas. Não trocar por pesquisa, caso ou dica que o original não tem. É contado: "Eu soube que…", "O que corre no Vale do
+   Silício é que…". O que tem fonte se afirma; o que é relato fica, dito como relato, sem o nome do autor e sem acusar alguém
+   pelo nome. Reel que só existe por causa da vida do autor não se refaz.
+1. **Onde sai a vivência do autor entra o "eu soube"**, e a posição do Nei, com as palavras dele, quando houver. Sem posição
+   dele, pergunte ou provoque em "você"; nunca invente opinião nem vivência ("eu vi", "eu fui").
 2. **Conta uma história, não uma pesquisa.** Uma cena que a pessoa já viveu, com fala e consequência ("o diretor pergunta: de
    onde veio esse número? E você não sabe"). Um número forte sustenta; cinco esfriam.
 3. **Manchete que diz quem fez e acusa ou choca**, em 3 a 7 palavras ("A IA INVENTOU O NÚMERO. VOCÊ ASSINOU."). Pergunta que se responde com "não" e segue rolando é reprovada.
