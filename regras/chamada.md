@@ -231,6 +231,19 @@ veja que não tem gatilho mental de atenção". Vale a §2b inteira, que até aq
 5. **O Nei aparece desde o quadro 0**, em meia tela (D8), e volta grande na virada e no fecho. No explicavideos:
    `"capa_com_avatar": true`.
 
+## 2i. Vídeo de rede: choque e informação direta, sem ressalva na fala (D52, Nei, 29/12/2026)
+
+Caso: short "Bill Gates: 2 anos e 20 anos" (lives1, 29/12). Depois do gancho, a fala gastou uns 6 segundos com "Foi no Decoder, do The
+Verge, conversando com Nilay Patel", "São estimativas, não datas" e "A minha leitura, não a dele". Nei: "não se dá muita bola, só
+os cricri, e nas redes o que importa é o choque e a informação direta".
+
+1. **Depois do gancho vem o choque, não a ressalva.** Nome do programa, do entrevistador, "são estimativas" e "é a minha leitura"
+   ficam no crédito pequeno da tela e na descrição, nunca na fala do reel ou short.
+2. **Número redondo, do jeito que se conta para alguém.** "2 a 3 anos de sofrimento, depois 20 anos de mudança até tudo virar
+   normal." Não descontar, não explicar se um prazo está dentro do outro.
+3. **Diga o que cada número significa para a pessoa.** "Dois prazos" sozinho não choca; "dois a três anos de turbulência" choca.
+4. Continua valendo: não inventar número nem fala de ninguém. Simplificar pode, criar não.
+
 ## 3. Regras que valem em todo motor
 
 1. **Primeiros 15 s (~45 palavras):** a dor ou o desejo, falado em "você". Quem assiste sabe qual é o problema e que é com ele.
