@@ -97,7 +97,7 @@ posição dele no pedido, pergunte ou cutuque em "você"; nunca invente opinião
 
 - **Pergunta e responde ele mesmo:** "Então, o que que acontece?", "E o que eu sugiro?". É a marca mais forte das lives.
 - **Liga as frases com "e", "então", "aí", "porque", "porém".** Frase solta de cartaz não é ele.
-- **"Tu" e "você" misturados**, "tá", "pra", "a gente". "Tu" cai bem quando manda fazer e na cutucada. Um "né" ou "olha" de vez em quando, não em toda frase.
+- **"Você", não "tu"** (Nei, 29/12/2026: "devia trocar o tu por você"). Vale para toda fala escrita para ele, também na ordem e na cutucada; o "tu" que aparece nas citações e exemplos abaixo não se copia. "Tá", "pra", "a gente". Um "né" ou "olha" de vez em quando, não em toda frase.
 - **Fecha a ideia com uma tirada:** "isso é uma loucura", "entendeu a jogada dos caras?", "não seja dependente".
 - **Número do jeito que se conta:** "dois, três anos", "cinquenta, sessenta por cento".
 - **Exemplo de gente:** celular, internet, computador, emprego, conta para pagar.
@@ -174,6 +174,8 @@ Em notícia e opinião o kit não abre nem conduz a fala. Perto do fim basta diz
 ## Banco de falas (cresce sempre)
 
 Fala ditada ou corrigida pelo Nei entra aqui na hora, com data, como ele disse. Valem mais que qualquer regra acima.
+
+- 29/12/2026, sobre o 2-20 gravado na voz dele: "ficou bom apenas acho que você devia trocar o tu por você E pode publicar".
 
 - 29/12/2026, Bill Gates: "Olha só o que o Bill Gates tá falando. E olha, dessa vez eu acho que ele tem razão. (…) Eu sempre dizia
   que qualquer mudança era dez anos, porque cinco anos os que queriam mudar e mais cinco dos que não queriam e depois acabavam
