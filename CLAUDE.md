@@ -9,7 +9,7 @@ Baseado no método "design-os" do Claude Design Blueprint (originais em `fonte/b
 2. `memoria/correcoes.md` — o que o Nei já reprovou. Não repetir.
 3. Conforme a peça:
    - página/guia/curso → `regras/pagina-20.md` + `regras/texto.md`
-   - vídeo (16:9 ou 9:16) → `video/style.md` + `video/camera.md` + `video/revisao-5-quadros.md` + `regras/texto.md` (fala e legenda)
+   - vídeo (16:9 ou 9:16) → `video/style.md` + `video/legenda.md` (9:16 com o Nei) + `video/camera.md` + `video/revisao-5-quadros.md` + `regras/texto.md` (fala e legenda)
    - peça a partir de uma referência → `regras/bar.md`
 4. `MAPA-PROJETOS.md` — onde cada recurso entra em cada projeto.
 5. `DECISOES.md` — conflitos ainda em aberto. Se a peça cair num deles, **pergunte ao Nei**, não escolha sozinho.

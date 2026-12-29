@@ -205,6 +205,7 @@ Dono: `~/projetos/output/thumbviral/` + MEM/feedback_thumb_viral_codex.
 
 ## 8. Linha Vídeo
 Regras completas em `video/style.md` (padrão INEMA preenchido) e `video/camera.md`.
+- **Legenda padrão do 9:16 com o Nei (D55, 29/12/2026, em ajuste): `video/legenda.md`** — maiúsculas, 86 no ASS, palavra falada em verde, sobre o peito dele. Vence a linha abaixo nos vídeos novos.
 - Legenda de reel: Montserrat Black, contorno preto 8px, palavra-chave amarelo `#FACC15` (V7, 10/10/2026; antes âmbar `#F5A623`), ≥ 64px (86px no empilhado). (MS spec-reel.md:60-64) **Perfil viral do explicavideos (D50, 28/12/2026): branca com contorno preto 8px e palavra falada em azul `#38BDF8` ou verde `#4ADE80`, uma cor por frase, sem amarelo.**
 - Paletas dos motores próprios (hoje no código, sem arquivo):
   - eventosextremospub `motor/mapa.html`: fundo `#05080c`, vermelho `#ff2a1f`, âmbar `#ffd23f`, azul `#5ec8ff`, Inter.

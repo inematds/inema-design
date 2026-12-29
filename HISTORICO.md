@@ -73,3 +73,4 @@ Cada decisão do `DECISOES.md` ganha uma linha aqui com o valor antigo. As pági
 | 29/12/2026 | D52 — ressalva na fala de reel e short | Fonte, entrevistador e "são estimativas" ditos na fala depois do gancho | Só no crédito da tela e na descrição; a fala vai do gancho ao choque | Short "Bill Gates: 2 anos e 20 anos" (lives1, 29/12/2026) |
 | 29/12/2026 | D53 — modelo da voz do Nei | Fala escrita a partir do bloco CHAMADA e dos críticos | Fala escrita primeiro por `regras/voz-nei.md` | Roteiros até 29/12/2026 |
 | 29/12/2026 | D54 — tratamento na fala do Nei | "Tu" e "você" misturados; "tu" na ordem e na cutucada | Só "você" | Vídeos 2-20 (msgs 7839 e 7840) e Gartner |
+| 29/12/2026 | D55 — legenda do 9:16 do Nei | 68 px no centro da emenda; cada motor com a sua | `video/legenda.md`: 86, maiúsculas, acima da emenda | Reels "Nei em cima" (msgs 7922, 7923, 7926) e motores até serem mexidos |
