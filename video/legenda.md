@@ -21,7 +21,7 @@ Style: L,Montserrat Black,86,&H00FFFFFF,&H00000000,&H00000000,0,1,8,0,5,40,40,0
 
 Palavra falada: `{\c&H80DE4A&}PALAVRA{\c&HFFFFFF&}`. Posição no formato "Nei em cima" (título 0–330, Nei 330–1040, imagem 1040–1920): `{\pos(540,982)}`.
 
-Modelo em uso: `~/projetos/output/reels-nei-em-cima/monta.py`.
+Modelo em uso: `~/projetos/rttx/montar.py`.
 
 ## Ajustes
 
