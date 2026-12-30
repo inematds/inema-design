@@ -58,6 +58,7 @@ Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e anális
 - 08/10 — Vídeo refeito sem "Fonte: …" escrito.
 
 ## Short / reel
+- 30/12 — rttx v0.1.0 (apavorado, assalto, gartner; v3 msgs 7960 a 7962): Nei e cena colados e manchete perto do pé da tela. Nei: "teria que ter uma faixa na divisão"; "nunca texto bem embaixo porque não dá para ver". A faixa com a manchete dentro foi recusada: "como estava é mais impactante". Regra: D57.
 - 24/11 — OpenBot A/B/C: vídeo de ferramenta aberto com cena/historinha e o produto só depois; capa do B 1,9 s. Produto primeiro, curto, sem história; capa ≥ 3 s (D30).
 - 20/10 — r7ex "8 modelos novos de IA": imagens de metáfora (chip, lâmpada, dragão, tênis) sem o logo dos produtos, 2–3 nomes num painel pequeno embaixo, gancho genérico e vazamento dito com cautela = "fraco, não teve impacto, sem logo, sem texto em cada assunto". Produto citado = logo real + nome grande na tela dele (D13); lista sobe, embaixo só um título (D14); validar cada etapa por impacto (D15).
 - 07/10 — Short no YouTube não leva thumb.

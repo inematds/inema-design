@@ -56,7 +56,7 @@ MS = `~/.claude/skills/makeshorts`, EXV2 = `~/projetos/explicavideos/engine/v2/A
 - **reel7etapas (D10, 18/10/2026):** objetivo = público no inema.club; plano (público, ganho/dor/desejo, nota de potencial) antes da fala; rosto desde o quadro 0 em meia tela → PiP; ≥ 2 diagramas/visuais que ensinam; CTA "tá tudo no inema.club, ou me pede o link".
 - **r7ex e r7exp (D16, 21/10/2026):** o rosto ABRE em meia tela no quadro 0 — 9:16 metade de baixo (1080x960 em y 960) na parte 1; 16:9 metade direita até o fim da capa — e depois vai para o PiP, voltando à meia tela onde o plano pedir (`avatar: meia` na parte do r7ex). Título da capa no alto (9:16) ou à esquerda (16:9), fora do rosto.
 - **Reels 9:16 do r7exp (D17, 22/10/2026):** avatar no terço de baixo (1080x640 em y 1280) o reel inteiro; 2/3 de cima = título · explicativo · imagem de impacto. Quadro 0 = capa nos 2/3 de cima (imagem de impacto + título ≤ 4 palavras) até o fim da 1ª frase; legenda depois, no pé dos 2/3. O completo 16:9 do r7exp segue o D16.
-- **rttx (D56, 30/12/2026):** quadro 0 = thumb em tela cheia: um gancho de até 5 palavras desenhado dentro da arte, um assunto enorme com emoção extrema, o Nei falando em cima (0–800) dissolvendo na imagem; sem título nem legenda até uma pausa da fala entre 3 e 5,5 s. Depois: título no topo, Nei em cima, cena de filme com manchete embaixo. Regras: `~/projetos/rttx/PADRAO.md`.
+- **rttx (D56, 30/12/2026):** quadro 0 = thumb em tela cheia: um gancho de até 5 palavras desenhado dentro da arte, um assunto enorme com emoção extrema, o Nei falando em cima (0–800) dissolvendo na imagem; sem título nem legenda até uma pausa da fala entre 3 e 5,5 s. Depois: título no topo, Nei em cima, cena de filme com manchete embaixo. Regras: `~/projetos/rttx/PADRAO.md`. Depois da abertura, fio branco de 22 px entre o Nei e a cena, sem texto e sem amarelo (D57).
 
 ### Ritmo
 - Uma ideia por short. (MEM/feedback_shorts_virais)
@@ -69,7 +69,7 @@ MS = `~/.claude/skills/makeshorts`, EXV2 = `~/projetos/explicavideos/engine/v2/A
 ### Texto na tela
 - **Legenda padrão do 9:16 com o Nei (D55, 29/12/2026, em ajuste): `legenda.md`.** Vence a linha abaixo nos vídeos novos.
 - Legenda palavra a palavra, 1–3 palavras, ≤ 22 caracteres; Montserrat Black, contorno preto 8px, palavra-chave amarelo `#FACC15` (V7, 10/10/2026; antes âmbar `#F5A623`), ≥ 64px. (spec-reel.md:60-64) **Perfil viral do explicavideos (D50, 28/12/2026): branca com contorno preto 8px e palavra falada em azul `#38BDF8` ou verde `#4ADE80`, uma cor por frase, sem amarelo.**
-- Safe area: topo 10%, base 20%, laterais 6%, coluna direita 12%. Legenda não cobre o rosto. (reel-profiles.json)
+- Safe area: topo 10%, base 20%, laterais 6%, coluna direita 12%. **Nenhum texto abaixo de 1530 px no 9:16: o app cobre e ninguém lê (D57, 30/12/2026).** Legenda não cobre o rosto. (reel-profiles.json)
 
 ### Áudio
 - **Sem efeitos sonoros no meio** (D7, 15/10/2026): só voz + trilha baixa (`som_viral.py --sem-efeitos`).

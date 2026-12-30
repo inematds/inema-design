@@ -75,3 +75,4 @@ Cada decisão do `DECISOES.md` ganha uma linha aqui com o valor antigo. As pági
 | 29/12/2026 | D54 — tratamento na fala do Nei | "Tu" e "você" misturados; "tu" na ordem e na cutucada | Só "você" | Vídeos 2-20 (msgs 7839 e 7840) e Gartner |
 | 29/12/2026 | D55 — legenda do 9:16 do Nei | 68 px no centro da emenda; cada motor com a sua | `video/legenda.md`: 86, maiúsculas, acima da emenda | Reels "Nei em cima" (msgs 7922, 7923, 7926) e motores até serem mexidos |
 | 30/12/2026 | D56 — abertura do formato "Nei em cima" (rttx) | Quadro 0 = título no topo, o Nei, legenda e manchete na foto | Quadro 0 = thumb em tela cheia, um gancho só dentro da arte, com o Nei em cima | Reels de 29/12/2026 (itens 6042, 6043 e 6044 do x3) |
+| 30/12/2026 | D57 — divisão e altura do texto no rttx | Nei e cena colados; manchete até 1645 px | Fio branco de 22 px; nenhum texto abaixo de 1530 px | rttx v0.1.0 (msgs 7960 a 7962 do v3) |
