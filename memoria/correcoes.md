@@ -3,6 +3,9 @@
 Uma regra por linha, com data. Lido antes de toda peça. Quando o Nei corrigir algo visual, acrescente aqui (mais recente no topo de cada seção).
 Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e análises de erro, consolidadas em 10/10/2026.
 
+## Guia de lançamento ou comparativo
+- 01/01 — guia do Grok 5: só texto e ilustração de robô. Nei: "não vi os gráficos de comparativo, não vi os gráficos originais, não vi evolução, parece uma enrolação". Peça sobre modelo ou produto com números mostra no alto: os gráficos originais da fonte (capturados, com crédito), o comparativo em barras e a evolução sobre a versão anterior.
+
 ## Vídeo — abertura
 - 29/12 — short "Bill Gates: 2 anos e 20 anos" (lives1): depois do gancho a fala citou programa, entrevistador, "são estimativas, não datas" e "minha leitura, não a dele". Nei: "não se dá muita bola, só os cricri, e nas redes o que importa é o choque e a informação direta"; o certo é "2 a 3 anos de sofrimento e 20 anos de mudança até tudo virar normal". Regra D52 (`regras/chamada.md` §2i).
 - 29/12 — vigia-beprecht, os 3 refaz (número errado, rótulo do Instagram, casamento de agentes): o assunto do original foi trocado por pesquisa ou por uma parte menor. Nei: "o que o vídeo original mostra e fala é diferente do que produzimos"; o refaz é contado, "algo como eu soube". Regra D51 (`regras/chamada.md` §2h, item 0).
